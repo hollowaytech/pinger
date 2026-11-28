@@ -1,2 +1,13 @@
-# pinger
+# pinger 🌐
 PowerShell script that lets you ping an IP address
+# Features 💡
+- Uses ping command to ping IP address 
+- Lets you enter any IP you want that is valid
+- Displays error message if IP or ping request did not go through
+- Infinite loop on script unless you type 'e' to exit
+# Installation and Setup ⬇️:
+- Install ping.ps1 from this repository
+- Go to PowerShell and run as administrator
+- Go to directory of where script is stored
+- Run command '.\ping.ps1'
+- Enjoy!
