@@ -9,5 +9,6 @@ PowerShell script that lets you ping an IP address
 - Install ping.ps1 from this repository
 - Go to PowerShell and run as administrator
 - Go to directory of where script is stored
+- Run command 'Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass'
 - Run command '.\ping.ps1'
 - Enjoy!
