@@ -1,5 +1,5 @@
 # pinger 🌐
-PowerShell script that lets you ping an IP address
+PowerShell script that lets you ping an IP address or test port connection
 # Features 💡
 - Uses ping command to ping IP address 
 - Lets you enter any IP you want that is valid
