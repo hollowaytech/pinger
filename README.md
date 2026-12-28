@@ -7,6 +7,7 @@ PowerShell script that lets you ping an IP address
 - Infinite loop on script unless you type 'e' to exit
 # NEW FEATURES AND UPDATES❗❗
 - Lets you enter a custom amount of packets
+- Lets you enter a custom port number and tests port connection
 - Fixed wrong messages and bugs 
 # Installation and Setup ⬇️:
 - Install ping.ps1 from this repository
